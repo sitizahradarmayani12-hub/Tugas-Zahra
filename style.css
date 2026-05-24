@@ -1,0 +1,566 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#1b1b1b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#d4a373;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    transition:0.4s;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:#d4a373;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    display:inline-block;
+    padding:13px 30px;
+    background:#d4a373;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#b08968;
+    transform:scale(1.05);
+}
+
+.btn2{
+    background:#333;
+}
+
+.btn2:hover{
+    background:#555;
+}
+
+/* =========================
+   HERO HOME
+========================= */
+
+.hero{
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:100px 30px;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero-content h1{
+    font-size:75px;
+    margin-bottom:25px;
+}
+
+.hero-content span{
+    color:#d4a373;
+}
+
+.hero-content p{
+    font-size:20px;
+    line-height:2;
+    color:#ddd;
+    margin-bottom:35px;
+}
+
+.hero-button{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* =========================
+   INFO HOME
+========================= */
+
+.info-home{
+    padding:100px 50px;
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.info-card{
+    width:320px;
+    background:#1e1e1e;
+    padding:40px 30px;
+    border-radius:30px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.info-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #d4a373;
+}
+
+.info-card h2{
+    margin-bottom:20px;
+    color:#d4a373;
+}
+
+.info-card p{
+    line-height:2;
+    color:#ddd;
+}
+
+/* =========================
+   ABOUT HOME
+========================= */
+
+.about-home{
+    padding:100px 50px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-image img{
+    width:300px;
+    height:220px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.about-text{
+    max-width:500px;
+}
+
+.about-text h1{
+    font-size:50px;
+    margin-bottom:25px;
+    color:#d4a373;
+}
+
+.about-text p{
+    line-height:2;
+    color:#ddd;
+    margin-bottom:20px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu-home{
+    padding:100px 50px;
+    text-align:center;
+}
+
+.menu-home h1{
+    font-size:55px;
+    margin-bottom:50px;
+    color:#d4a373;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.menu-card{
+    width:280px;
+    background:#1e1e1e;
+    border-radius:30px;
+    padding:25px;
+    transition:0.4s;
+}
+
+.menu-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #d4a373;
+}
+
+.menu-card img{
+    width:220px;
+    height:160px;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.menu-card h2{
+    margin-bottom:15px;
+    color:#d4a373;
+}
+
+.menu-card h3{
+    color:white;
+}
+
+/* =========================
+   TESTIMONI
+========================= */
+
+.testimoni{
+    padding:100px 50px;
+    text-align:center;
+}
+
+.testimoni h1{
+    font-size:55px;
+    margin-bottom:50px;
+    color:#d4a373;
+}
+
+.testimoni-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.testi-card{
+    width:320px;
+    background:#1e1e1e;
+    padding:35px;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.testi-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #d4a373;
+}
+
+.testi-card p{
+    line-height:2;
+    color:#ddd;
+    margin-bottom:20px;
+    font-style:italic;
+}
+
+.testi-card h3{
+    color:#d4a373;
+}
+
+/* =========================
+   OWNER
+========================= */
+
+.owner-home{
+    padding:100px 50px;
+    display:flex;
+    justify-content:center;
+}
+
+.owner-box{
+    background:#1e1e1e;
+    padding:50px;
+    border-radius:35px;
+    text-align:center;
+    max-width:750px;
+    width:100%;
+}
+
+.owner-box h1{
+    font-size:50px;
+    color:#d4a373;
+    margin-bottom:20px;
+}
+
+.owner-box h2{
+    margin-bottom:20px;
+}
+
+.owner-box p{
+    line-height:2;
+    color:#ddd;
+}
+
+/* =========================
+   PROFIL
+========================= */
+
+.profil-hero{
+    min-height:80vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1400');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:100px 30px;
+}
+
+.profil-content{
+    max-width:700px;
+}
+
+.profil-content h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.profil-content p{
+    line-height:2;
+    color:#ddd;
+    font-size:18px;
+}
+
+/* =========================
+   TENTANG
+========================= */
+
+.tentang-modern{
+    padding:100px 50px;
+    display:flex;
+    justify-content:center;
+}
+
+.tentang-card{
+    background:#1e1e1e;
+    padding:40px;
+    border-radius:35px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    max-width:1100px;
+    width:100%;
+}
+
+.tentang-gambar img{
+    width:280px;
+    height:210px;
+    object-fit:cover;
+    border-radius:25px;
+}
+
+.tentang-isi{
+    max-width:500px;
+}
+
+.tentang-isi h1{
+    font-size:45px;
+    color:#d4a373;
+    margin-bottom:20px;
+}
+
+.tentang-isi p{
+    line-height:2;
+    color:#ddd;
+}
+
+/* =========================
+   GALERI
+========================= */
+
+.galeri-container{
+    padding:100px 50px;
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.galeri-card{
+    background:#1e1e1e;
+    padding:20px;
+    border-radius:25px;
+    transition:0.4s;
+}
+
+.galeri-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #d4a373;
+}
+
+.galeri-card img{
+    width:220px;
+    height:150px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+/* =========================
+   KONTAK
+========================= */
+
+.kontak-hero{
+    min-height:85vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+
+    url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1400');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:100px 30px;
+}
+
+.kontak-content{
+    max-width:700px;
+}
+
+.kontak-content h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.kontak-content p{
+    line-height:2;
+    color:#ddd;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#1b1b1b;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+footer p{
+    color:#ccc;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:45px;
+    }
+
+    .about-home{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-image img{
+        width:250px;
+        height:180px;
+    }
+
+    .menu-card,
+    .info-card,
+    .testi-card{
+        width:100%;
+    }
+
+    .menu-card img{
+        width:100%;
+        height:180px;
+    }
+
+    .galeri-card img{
+        width:190px;
+        height:130px;
+    }
+
+    .tentang-card{
+        text-align:center;
+    }
+
+    .tentang-gambar img{
+        width:240px;
+        height:180px;
+    }
+
+}
